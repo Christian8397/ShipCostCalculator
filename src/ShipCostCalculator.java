@@ -6,7 +6,7 @@ public class ShipCostCalculator
     {
         Scanner in =  new Scanner(System.in);
         double itemPrice = 0.0;
-        final double SHIP_RATE = .02; 
+        final double SHIP_RATE = .02;
         double shipCost = 0.0;
         double totalCost = 0.0;
         String trash =""; // if hasnextint isnt a number
